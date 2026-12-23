@@ -20,10 +20,6 @@ const Shop = () => {
   const [searchParams, setSearchParams] = useSearchParams();
   const navigate = useNavigate();
 
-  // Load existing cart items from localStorage so previous items don't get overwritten
-  const [cart, setCart] = useState(() => {
-    return JSON.parse(localStorage.getItem("cart")) || [];
-  });
 
   const [wishlist, setWishlist] = useState(() => {
     return JSON.parse(localStorage.getItem("wishlist")) || [];
@@ -81,7 +77,6 @@ const Shop = () => {
       updatedCart = [...existingCart, { ...item, quantity: 1 }];
     }
 
-    setCart(updatedCart);
     localStorage.setItem("cart", JSON.stringify(updatedCart));
     navigate("/cart");
   };

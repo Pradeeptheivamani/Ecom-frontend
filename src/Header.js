@@ -30,9 +30,9 @@ const Header = () => {
   return (
     <>
       <div className="scroll-container">
-        <marquee>
+        <div className="scroll-text">
           Free shipping. Easy Exchange Available. 200/- Advance Required For Confirmation
-        </marquee>
+        </div>
       </div>
 
       <div className="header-container">
