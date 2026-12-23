@@ -1,13 +1,14 @@
 import React, { useState, useEffect } from "react";
 import { Link } from "react-router";
 import axios from "axios";
+import API_BASE_URL from "./api";
 import { CardMedia, Typography, Box } from "@mui/material";
 
 const Home = () => {
     const [count, setCount] = useState([]);
 
     useEffect(() => {
-        axios.get('http://localhost:5000/addProducts')
+        axios.get(`${API_BASE_URL}/addProducts`)
             .then((res) => {
                 setCount(res.data);
             });

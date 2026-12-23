@@ -3,6 +3,7 @@ import TextField from '@mui/material/TextField';
 import Paper from '@mui/material/Paper';
 import { Button } from '@mui/material';
 import axios from 'axios';
+import API_BASE_URL from './api';
 import { useNavigate } from 'react-router'; 
 
 const Login = () => {
@@ -22,7 +23,7 @@ const Login = () => {
   const handleSubmit = async (e) => {
     e.preventDefault();
     try {
-      const res = await axios.post('http://localhost:5000/addUsers', value);
+      const res = await axios.post(`${API_BASE_URL}/addUsers`, value);
       console.log(res.data);
       if (res.data.success) {
         alert('user saved successfully');

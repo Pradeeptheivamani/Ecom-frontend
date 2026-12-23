@@ -2,7 +2,8 @@ import React, { useState } from "react";
 import TextField from "@mui/material/TextField";
 import Button from "@mui/material/Button";
 import "./AddProduct.css";
-import axios from "axios"; 
+import axios from "axios";
+import API_BASE_URL from "./api";
 
 const AddProduct = () => {
   const [Product, setProduct] = useState({
@@ -24,7 +25,7 @@ const AddProduct = () => {
   };
  
   const handleSubmit=()=>{
-    axios.post('http://localhost:5000/addProducts',Product)
+    axios.post(`${API_BASE_URL}/addProducts`, Product)
   }
   return (
     <>

@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from "react";
 import axios from "axios";
+import API_BASE_URL from "./api";
 import "./Category.css";
 import { useNavigate } from "react-router";
 
@@ -8,7 +9,7 @@ const Category = () => {
     const navi = useNavigate();
 
     useEffect(() => {
-        axios.get("http://localhost:5000/addProducts")
+        axios.get(`${API_BASE_URL}/addProducts`)
             .then((res) => {
                 setCot(res.data);
             })

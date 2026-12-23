@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from "react";
 import "./Shop.css";
 import axios from "axios";
+import API_BASE_URL from "./api";
 import { useSearchParams, useNavigate } from "react-router";
 import {
   Card,
@@ -30,7 +31,7 @@ const Shop = () => {
 
   useEffect(() => {
     axios
-      .get("http://localhost:5000/addProducts")
+      .get(`${API_BASE_URL}/addProducts`)
       .then((res) => {
         setShow(res.data);
       })
