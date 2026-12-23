@@ -1,0 +1,12 @@
+.Box{
+    align-items: center;
+    text-align: center;
+    margin-right: 30%;
+}
+h1 {
+  background-color: rgb(0, 0, 0);
+  color: white;
+  width: 30%;
+  text-align: center;
+  border: 5px solid saddlebrown;
+}
